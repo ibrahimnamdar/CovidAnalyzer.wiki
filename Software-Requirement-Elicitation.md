@@ -1,0 +1,11 @@
+## Main Concept: COVID related posts to examine the public response to
+interventions
+
+### Requirements:
+
+* Get 100k tweets about covid under the hashtag #covid
+* Determine the hashtags that is used with #covid that signify a response to covid related interventions. 
+E.g. #openschools #openrestaurants
+* Get a count of tweets under each hashtag previously found. E.g. count of #openschools
+* Sort these counts day by day from march to today.
+* Show sorted data in a graph.

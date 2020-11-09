@@ -1,5 +1,4 @@
-## Main Concept: COVID related posts to examine the public response to
-interventions
+## Main Concept: COVID related posts to examine the public response to interventions
 
 ### Requirements:
 

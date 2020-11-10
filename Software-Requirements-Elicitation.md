@@ -8,3 +8,7 @@ E.g. #openschools #openrestaurants
 * Get a count of tweets under each hashtag previously found. E.g. count of #openschools
 * Sort these counts day by day from march to today.
 * Show sorted data in a graph.
+
+What is the project for?
+What kind of analysis should be in the application?
+Do you have a preference for content of the report?

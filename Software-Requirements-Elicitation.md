@@ -9,6 +9,6 @@ E.g. #openschools #openrestaurants
 * Sort these counts day by day from march to today.
 * Show sorted data in a graph.
 
-What is the project for?
-What kind of analysis should be in the application?
-Do you have a preference for content of the report?
+1. What is the project for?
+2. What kind of analysis should be in the application?
+3. Do you have a preference for content of the report?

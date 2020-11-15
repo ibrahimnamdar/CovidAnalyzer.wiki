@@ -25,4 +25,15 @@ E.g. #openschools #openrestaurants
 
 ## Scenarios
 
+### Scenario 1
+
+1. User A enters the application.
+2. Application displays a dashboard of recent data analysis.
+3. User A selects data language as English.
+4. User A selects data data as greater than 01.11.2020.
+5. User A clicks on "Display" button.
+6. The system displays a dashboard with given filters.
+
 ## Mockups
+
+![Mockup 1](https://user-images.githubusercontent.com/25955072/99194253-5d0ef500-278f-11eb-8ec0-ef8b34f24943.png)

@@ -23,4 +23,6 @@ E.g. #openschools #openrestaurants
 * User interaction with the user interface should take no longer than 0.1 seconds.
 * All pages should be accessible to everyone.
 
+## Scenarios
 
+## Mockups

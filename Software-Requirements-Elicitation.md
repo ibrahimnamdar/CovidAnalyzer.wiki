@@ -37,3 +37,10 @@ E.g. #openschools #openrestaurants
 ## Mockups
 
 ![Mockup 1](https://user-images.githubusercontent.com/25955072/99194253-5d0ef500-278f-11eb-8ec0-ef8b34f24943.png)
+
+## Glossary
+
+* Tweet: A post made on the social media application Twitter
+* Hashtag: When you use a hashtag in a Tweet, it becomes linked to all of the other Tweets that include it. Including a hashtag gives a Tweet context and can give a conversation longevity.
+* Dashboard: A dashboard is a type of graphical user interface which often provides at-a-glance views of key performance indicators relevant to a particular objective or business process. In other usage, "dashboard" is another name for "progress report" or "report" and considered a form of data visualization.
+
